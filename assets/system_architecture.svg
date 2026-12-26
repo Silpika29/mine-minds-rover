@@ -90,7 +90,7 @@
     <text x="130" y="193" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8" text-anchor="middle">Immediate regulatory safety limits</text>
     <rect x="30" y="212" width="200" height="45" rx="4" fill="#0f172a" />
     <text x="130" y="229" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#38bdf8" text-anchor="middle">Layer 2: Random Forest + XAI</text>
-    <text x="130" y="245" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8" text-anchor="middle">21 rolling features &amp; risk score</text>
+    <text x="130" y="245" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8" text-anchor="middle">23 features &amp; risk score</text>
 
     <!-- Database -->
     <rect x="20" y="285" width="220" height="55" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1" />
@@ -107,7 +107,7 @@
       WebSocket Broadcaster
     </text>
     <text x="130" y="402" font-family="monospace" font-size="10" fill="#cbd5e1" text-anchor="middle">
-      /ws/live (2Hz stream)
+      /ws/live (2 s simulator interval)
     </text>
   </g>
 
@@ -144,7 +144,7 @@
       Explainable AI Card
     </text>
     <text x="130" y="272" font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">
-      Perturbation factor rankings
+      Threshold/trend-based explanations
     </text>
 
     <rect x="20" y="305" width="220" height="60" rx="8" fill="#1e293b" stroke="#ef4444" stroke-width="1" />
@@ -173,3 +173,4 @@
   <path d="M 630 495 L 700 495" stroke="#10b981" stroke-width="3" stroke-dasharray="6,4" fill="none" />
   <polygon points="698,490 708,495 698,500" fill="#10b981" />
 </svg>
+

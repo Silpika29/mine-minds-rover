@@ -61,10 +61,10 @@
     </text>
     <line x1="20" y1="42" x2="280" y2="42" stroke="#334155" stroke-width="1" />
     <text x="25" y="70" font-family="monospace" font-size="11" fill="#cbd5e1">• 5-step rolling window buffer</text>
-    <text x="25" y="95" font-family="monospace" font-size="11" fill="#cbd5e1">• 21 statistical trend features</text>
+    <text x="25" y="95" font-family="monospace" font-size="11" fill="#cbd5e1">• 23 features (5-step window)</text>
     <text x="25" y="120" font-family="monospace" font-size="11" fill="#cbd5e1">• Random Forest (120 trees)</text>
     <text x="25" y="145" font-family="monospace" font-size="11" fill="#cbd5e1">• 0 - 100 Composite Risk Index</text>
-    <text x="25" y="170" font-family="monospace" font-size="11" fill="#cbd5e1">• Perturbation Factor Ranking</text>
+    <text x="25" y="170" font-family="monospace" font-size="11" fill="#cbd5e1">• Threshold/trend-based explanations</text>
     <text x="150" y="192" font-family="system-ui, sans-serif" font-size="10" font-weight="bold" fill="#38bdf8" text-anchor="middle">
       EARLY DETECTION INTELLIGENCE
     </text>
@@ -88,3 +88,4 @@
     </text>
   </g>
 </svg>
+

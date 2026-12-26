@@ -1,4 +1,4 @@
-# 🪨 MINE MINDS: Autonomous Underground Mining Safety Rover & Digital Patrol System
+# 🪨 MINE MINDS: Remote-Controlled Underground Mining Safety Rover & Digital Patrol System
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.124-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-18.2-61DAFB.svg?logo=react&logoColor=black)](https://reactjs.org)
@@ -23,8 +23,8 @@ The **Mine Minds Rover** platform is an end-to-end industrial mission control, t
 ![System Architecture](assets/system_architecture.svg)
 
 The platform implements a **Dual-Layer Safety Architecture**:
-- **Layer 1: Deterministic Safety Rule Engine**: Evaluates immediate regulatory limits ($CH_4 \ge 1000\text{ ppm}$, $CO \ge 150\text{ ppm}$, $\text{Vibration} \ge 1.0\text{g}$, $\text{Water}=\text{True}$, $\text{Temp} \ge 45^\circ\text{C}$). Takes absolute precedence for life-safety emergency alarms.
-- **Layer 2: Machine Learning Random Forest & Explainable AI (XAI)**: Analyzes rolling 5-step time-series windows (21 engineered features) to detect gradient anomalies, computes a $0 - 100$ continuous composite risk score, and generates human-readable factor attributions (*"Why did the AI flag this sector?"*).
+- **Layer 1: Deterministic Safety Rule Engine**: Evaluates immediate threshold limits ($CH_4 \ge 1000\text{ ppm}$, $CO \ge 150\text{ ppm}$, $\text{Vibration} \ge 1.0\text{g}$, $\text{Water}=\text{True}$, $\text{Temp} \ge 45^\circ\text{C}$, $\text{Battery} \le 15\%$). Takes absolute precedence for life-safety emergency alarms.
+- **Layer 2: Machine Learning Random Forest & Explainable AI (XAI)**: Analyzes rolling 5-step time-series windows (23 engineered features) to detect gradient anomalies, computes a $0 - 100$ continuous composite risk score, and generates threshold/trend-based hazard explanations (*"Why did the AI flag this sector?"*). Trained and evaluated on a **synthetic prototype dataset** (not validated on real mine data).
 
 ![Dual-Layer Safety Flow](assets/dual_layer_safety_flow.svg)
 
@@ -34,9 +34,9 @@ The platform implements a **Dual-Layer Safety Architecture**:
 
 ### Backend & AI
 - **API Framework**: Python 3.10+ / FastAPI with Asynchronous REST & WebSocket Endpoints
-- **Database ORM**: SQLAlchemy 2.0 with SQLite / PostgreSQL support (12 relational models)
-- **Machine Learning**: scikit-learn `RandomForestClassifier` (120 estimators, balanced weights, **100% Critical Recall**)
-- **Explainable AI**: Feature perturbation ranking engine producing human-readable hazard explanations
+- **Database ORM**: SQLAlchemy 2.0 with SQLite / PostgreSQL support (13 relational tables)
+- **Machine Learning**: scikit-learn `RandomForestClassifier` (120 estimators, balanced weights; trained and evaluated on 6,000 **synthetic** samples — **not** validated on real mine data)
+- **Explainable AI**: Threshold- and trend-based explanation engine producing human-readable hazard explanations
 - **Report Generation**: ReportLab automated PDF patrol reports & CSV telemetry streaming
 - **Authentication**: OAuth2 Password Flow + JWT (HMAC-SHA256) + bcrypt role-based access control (`admin`, `supervisor`, `authority`)
 
@@ -189,3 +189,4 @@ All **11 tests pass** covering password hashing, JWT authorization, Layer 1 safe
 ## 📜 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
